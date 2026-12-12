@@ -1,0 +1,33 @@
+﻿============================================================
+ SP404_Bridge for djay Pro 6 (Windows) - セットアップ案内
+============================================================
+
+【事前に必要なもの / Prerequisites】
+1. loopMIDI (Tobias Erichsen)
+   本アプリは仮想MIDIポートを使用します。
+   未導入の場合は、以下の公式サイトから loopMIDI をインストールし、
+   「SP404_to_djay」という名前のポートを1つ作成してください。
+   https://www.tobias-erichsen.de/software/loopmidi.html
+   （※インストール完了画面のチェックボックスからも開けます）
+
+2. djay Pro 6 (Windows) 側の設定
+   - MIDIマッピング（SP404_to_djay.djayMidiMapping）を読み込む
+   - 設定 > OSC 出力を有効化（送信先: 127.0.0.1 / ポート: 9000）
+   - オーディオ設定でミキサーモードを「External」に設定
+
+------------------------------------------------------------
+ English Guide
+------------------------------------------------------------
+
+[Prerequisites]
+1. loopMIDI (by Tobias Erichsen)
+   This bridge requires a virtual MIDI port.
+   If you haven't installed it yet, please download loopMIDI from:
+   https://www.tobias-erichsen.de/software/loopmidi.html
+   Then create a virtual port named: SP404_to_djay
+   (You can also open this page from the final screen of this installer.)
+
+2. djay Pro 6 (Windows) Setup
+   - Import the custom MIDI mapping (SP404_to_djay.djayMidiMapping)
+   - Enable OSC Output in Settings (Host: 127.0.0.1 / Port: 9000)
+   - Set Audio Mixer Mode to "External"
