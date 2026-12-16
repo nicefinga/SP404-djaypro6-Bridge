@@ -64,7 +64,7 @@ def send_exit_screen():
     if not outs:
         print("SP-404MKIIが見つかりません。"); return
     with mido.open_output(outs[0]) as port:
-        for cc in (0x15, 0x16, 0x17, 0x18):
+        for cc in (0x0C, 0x0D, 0x15, 0x16, 0x17, 0x18):
             port.send(mido.Message('control_change', channel=15, control=cc, value=0))
         port.send(mido.Message('sysex', data=[0x00, 0x20, 0x7F, 0x02]))
         port.send(mido.Message('sysex', data=[0x00, 0x20, 0x7F, 0x12]))

@@ -6,6 +6,7 @@ APP_NAME = "SP404_Bridge"
 DEFAULT_CONFIG = {
     "sp_port_keyword": "SP-404",
     "virtual_midi_port": "SP404_to_djay",
+    "feedback_midi_port": "djay_to_SP404",
     "djay_process_name": "djayApp.exe",
     "osc_host": "127.0.0.1",
     "osc_port": 9000,
@@ -42,7 +43,7 @@ def load_config():
         with open(path, "r", encoding="utf-8") as f:
             data = json.load(f)
         if isinstance(data, dict):
-            for k in ("sp_port_keyword", "virtual_midi_port", "djay_process_name", "osc_host"):
+            for k in ("sp_port_keyword", "virtual_midi_port", "feedback_midi_port", "djay_process_name", "osc_host"):
                 val = data.get(k)
                 if isinstance(val, str) and val.strip():
                     cfg[k] = val.strip()

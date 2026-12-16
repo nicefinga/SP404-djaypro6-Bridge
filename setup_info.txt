@@ -1,33 +1,47 @@
 ﻿============================================================
- SP404_Bridge for djay Pro 6 (Windows) - セットアップ案内
+ SP404_Bridge for djay Pro 6 (Windows) v2.0.0 セットアップ確認
 ============================================================
 
-【事前に必要なもの / Prerequisites】
-1. loopMIDI (Tobias Erichsen)
-   本アプリは仮想MIDIポートを使用します。
-   未導入の場合は、以下の公式サイトから loopMIDI をインストールし、
-   「SP404_to_djay」という名前のポートを1つ作成してください。
+【事前に必要な設定チェックリスト】
+1. loopMIDI (Tobias Erichsen) の仮想ポート作成
+   未導入の場合は公式サイトから導入してください：
    https://www.tobias-erichsen.de/software/loopmidi.html
    （※インストール完了画面のチェックボックスからも開けます）
+   - 必須ポート: SP404_to_djay（操作送信用）
+   - 任意ポート: djay_to_SP404（LED同期用：Magic Cue色 / Sync / Slicer）
+   ※後からポートを追加した場合はトレイの「Restart bridge」を実行
 
 2. djay Pro 6 (Windows) 側の設定
-   - MIDIマッピング（SP404_to_djay.djayMidiMapping）を読み込む
-   - 設定 > OSC 出力を有効化（送信先: 127.0.0.1 / ポート: 9000）
-   - オーディオ設定でミキサーモードを「External」に設定
+   - djay Pro 6 を終了し、以下のフォルダへマッピングを配置：
+     %USERPROFILE%\Music\djay\MIDI Mappings
+     ・SP404_to_djay.djayMidiMapping（必須）
+     ・djay_to_SP404.djayMidiMapping（全機能・LED同期用）
+   - djay 起動後、Settings > MIDI Devices に各ポートが表示されることを確認（マッピングは自動で適用）
+   - Settings > Advanced > OSC を有効化（127.0.0.1 / ポート 9000）
+   - Settings > Audio Devices でミキサーモードを「External」に設定
+
+※djay 起動中に [BANK C/H] を 3 秒長押しすると通常サンプラーへ復帰します。
+※詳細手順・トラブルシューティングは README / PDF マニュアルを参照。
 
 ------------------------------------------------------------
- English Guide
+ English Quick Checklist (v2.0.0)
 ------------------------------------------------------------
 
-[Prerequisites]
-1. loopMIDI (by Tobias Erichsen)
-   This bridge requires a virtual MIDI port.
-   If you haven't installed it yet, please download loopMIDI from:
-   https://www.tobias-erichsen.de/software/loopmidi.html
-   Then create a virtual port named: SP404_to_djay
+1. loopMIDI Virtual Ports (by Tobias Erichsen)
+   Download: https://www.tobias-erichsen.de/software/loopmidi.html
    (You can also open this page from the final screen of this installer.)
+   - Required port: SP404_to_djay (Control MIDI)
+   - Optional port: djay_to_SP404 (LED sync: Magic Cue / Sync / Slicer)
+   *If added later, click 'Restart bridge' from the system tray.
 
 2. djay Pro 6 (Windows) Setup
-   - Import the custom MIDI mapping (SP404_to_djay.djayMidiMapping)
-   - Enable OSC Output in Settings (Host: 127.0.0.1 / Port: 9000)
-   - Set Audio Mixer Mode to "External"
+   - Quit djay Pro 6 and copy the mapping files into:
+     %USERPROFILE%\Music\djay\MIDI Mappings
+     * SP404_to_djay.djayMidiMapping (Required)
+     * djay_to_SP404.djayMidiMapping (Optional, for full LED sync)
+   - Launch djay and confirm each port appears in Settings > MIDI Devices (mappings apply automatically)
+   - Enable OSC in Settings > Advanced > OSC (127.0.0.1 / Port 9000)
+   - Set Audio Mixer Mode to 'External' in Settings > Audio Devices
+
+*Hold [BANK C/H] for 3 seconds to return to normal sampler mode.
+*See README / User Manual PDF for full instructions and troubleshooting.
