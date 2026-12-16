@@ -57,7 +57,7 @@ Roland SP-404MKII を **Windows 版 djay Pro 6 専用**の DJ コントローラ
 > ブリッジ起動後にポートを作成したときは、タスクトレイの SP404_Bridge アイコンを右クリックして **Restart bridge** を実行してください。
 
 #### 2. SP404_Bridge のインストール
-1. GitHub の [Releases] ページから `SP404_Bridge_Setup_2.0.0.exe` をダウンロードします。
+1. GitHub の [Releases](https://github.com/nicefinga/SP404-djaypro6-Bridge/releases) ページから `SP404_Bridge_Setup_2.0.0.exe` をダウンロードします。
 2. インストーラーを実行し、画面の案内に従ってインストールします。
    - 「Windows ログイン時に自動起動する」にチェックを入れておくと、次回から手動起動が不要になります。
 3. 完了画面で「SP404_Bridge を今すぐ起動する」にチェックを入れたまま完了すると、タスクトレイに常駐します。
@@ -203,7 +203,7 @@ For full pad layouts and mode-by-mode controls, refer to the User Manual (PDF) i
 > Right-click the SP404_Bridge tray icon and click **Restart bridge** after creating the port.
 
 #### 2. Install SP404_Bridge
-1. Download `SP404_Bridge_Setup_2.0.0.exe` from the GitHub [Releases] page.
+1. Download `SP404_Bridge_Setup_2.0.0.exe` from the GitHub [Releases](https://github.com/nicefinga/SP404-djaypro6-Bridge/releases) page.
 2. Run the installer and follow the on-screen steps.
    - Check **"Start automatically with Windows"** if you want it to run in the background on login.
 3. Keep **"Launch SP404_Bridge now"** checked on the final screen to start the tray app.
