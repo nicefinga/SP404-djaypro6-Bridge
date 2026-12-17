@@ -1,5 +1,13 @@
 # SP404_Bridge for djay Pro 6 (Windows)
 
+> **Looking for the iPadOS / iOS version?**
+> Check out [nicefinga/SP404-djayPro-iOS-Bridge](https://github.com/nicefinga/SP404-djayPro-iOS-Bridge) (for iPadOS / iOS djay Pro using AUM & StreamByter).
+>
+> **iPadOS / iOS 版をお探しの方はこちら：**
+> [nicefinga/SP404-djayPro-iOS-Bridge](https://github.com/nicefinga/SP404-djayPro-iOS-Bridge)（AUM ＋ StreamByter を使った iPadOS / iOS 版 djay Pro 専用）
+
+---
+
 [English](#english) | [日本語](#日本語)
 
 ---
