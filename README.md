@@ -81,6 +81,7 @@ Roland SP-404MKII を **Windows 版 djay Pro 6 専用**の DJ コントローラ
       - ※誤上書きを防ぎたい場合は、各ファイルを右クリック →「プロパティ」から「読み取り専用」にチェックを入れてください（後から djay 上でマッピングを編集したい場合は外します）。
    4. loopMIDI を起動した状態で djay Pro 6 を開き、`Settings > MIDI Devices` に **`SP404_to_djay`** が表示されることを確認します。戻り MIDI を使う場合は **`djay_to_SP404`** も確認します。
       - マッピングは各ファイルに記録されたポート名に従って自動で適用されるため、手動での割り当ては不要です。
+      - Censor を使う場合のみ、djay の Instant FX 設定が別途必要です（操作マニュアル p.9）。
 2. **OSC 出力の有効化**:
    - djay Pro 6 の `Settings > Advanced > OSC` を開き、送信先を **`127.0.0.1`**、ポートを **`9000`** に設定して送信を開始（ボタンが `Stop` 表示）にします。
 3. **ミキサーモード設定**:
@@ -227,6 +228,7 @@ For full pad layouts and mode-by-mode controls, refer to the User Manual (PDF) i
       - *Optional: To prevent accidental overwrites, right-click each file -> Properties -> check **Read-only** (uncheck it if you later edit the mapping inside djay).*
    4. With loopMIDI running, launch djay Pro 6 and confirm that **`SP404_to_djay`** appears in `Settings > MIDI Devices`. If you use feedback LEDs, also confirm **`djay_to_SP404`**.
       - Each mapping file stores its target port name, so the mapping is applied automatically. No manual assignment is needed.
+      - To use Censor, a one-time Instant FX setting in djay is also required (see User Manual p.9).
 2. **Enable OSC Output**:
    - In `Settings > Advanced > OSC`, set Host to **`127.0.0.1`** and Port to **`9000`**, then start sending (button shows `Stop`).
 3. **Mixer Mode**:
